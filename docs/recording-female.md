@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 756 recorded so far.
+For a woman: these are the forms a woman says. 0 of 759 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -130,8 +130,9 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | File name | Spanish | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
 | `aa5d0afa6b` | quiero | KIÊ-rô | eu quero |  |
-| `006f9619a6` | quisiera un agua, por favor | ki-SSIÊ-ra un A-gua, pôr fa-BÔR | eu queria uma água, por favor |  |
+| `558a30f1b9` | le encargo un agua, por favor | lê ên-KAR-gô un A-gua, pôr fa-BÔR | eu queria uma água, por favor |  |
 | `7bd703cd22` | un agua, por favor | un A-gua, pôr fa-BÔR | part of: eu queria uma água, por favor |  |
+| `006f9619a6` | quisiera un agua, por favor |  | example in the note for: eu queria uma água, por favor |  |
 | `41cdc98fce` | no quiero | nô KIÊ-rô | não quero |  |
 | `2fb92ddcf2` | ¿quieres café? | ¿KIÊ-rês ka-FÊ? | você quer café? |  |
 | `fd3d44f63d` | tengo | TÊN-gô | eu tenho |  |
@@ -517,7 +518,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `3ea6f416da` | soy yo | sôi iô | sou eu |  |
 | `89dd78f57a` | ¿me escuchas? | ¿mê ês-KU-tchas? | você está me ouvindo? |  |
 | `1cbe606ab1` | no te escucho | nô tê ês-KU-tchô | não estou te ouvindo |  |
-| `8f82408f0b` | te llamo luego | tê IA-mô LUÊ-gô | te ligo depois |  |
+| `59a253cd68` | ahorita te marco | a-ô-RI-ta tê MAR-kô | te ligo depois |  |
+| `8f82408f0b` | te llamo luego |  | example in the note for: te ligo depois |  |
 | `5bda2f3d36` | mándame un mensaje | MAN-da-mê un mên-SA-hê | me manda uma mensagem |  |
 | `88c58bfc5c` | por WhatsApp | pôr UATS-ap | pelo WhatsApp |  |
 | `e5f9c84a49` | hablamos luego | a-BLA-môs LUÊ-gô | a gente se fala depois |  |
@@ -525,7 +527,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `c10e2f183d` | ¡hola! soy yo. ¿me escuchas? | ¡Ô-la! sôi iô. ¿mê ês-KU-tchas? | conversation: Oi! Sou eu. Está me ouvindo? |  |
 | `c7670fffeb` | ¿quién habla? no te escucho. | ¿kiên A-bla? nô tê ês-KU-tchô. | conversation: Quem fala? Não estou te ouvindo. |  |
 | `05606aa96a` | ¡soy yo, tu amiga! | ¡sôi iô, tu a-MI-ga! | conversation: Sou eu, sua amiga! |  |
-| `16573ccba8` | ah, perdón. te llamo luego. | a, pêr-DÔN. tê IA-mô LUÊ-gô. | conversation: Ah, desculpa. Te ligo depois. |  |
+| `d628623619` | ah, perdón. ahorita te marco. | a, pêr-DÔN. a-ô-RI-ta tê MAR-kô. | conversation: Ah, desculpa. Te ligo depois. |  |
 | `7396604c4c` | mejor mándame un mensaje por WhatsApp. | mê-HÔR MAN-da-mê un mên-SA-hê pôr UATS-ap. | conversation: Melhor me mandar uma mensagem pelo WhatsApp. |  |
 | `5e1c65f132` | sale. hablamos luego. | SA-lê. a-BLA-môs LUÊ-gô. | conversation: Beleza. A gente se fala depois. |  |
 
@@ -739,6 +741,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `4edc2ee496` | perdón, no puedo | pêr-DÔN, nô PUÊ-dô | desculpa, não posso |  |
 | `247bc8bce5` | la próxima | la PRÔK-si-ma | na próxima |  |
 | `540a910384` | me apunto | mê a-PUN-tô | estou dentro, eu vou |  |
+| `b784de51e6` | confirmo |  | example in the note for: estou dentro, eu vou |  |
 | `42575ee8bc` | hay una fiesta el sábado. ¿vas a venir? | ai U-na FIÊS-ta êl SA-ba-dô. ¿bas a bê-NIR? | conversation: Tem uma festa no sábado. Você vai vir? |  |
 | `609bada862` | ¿quién va? | ¿kiên ba? | conversation: Quem vai? |  |
 | `b3e8ffb3cc` | mis amigos. mi hermano también viene. te va a encantar. | mis a-MI-gôs. mi êr-MA-nô tam-BIÊN BIÊ-nê. tê ba a ên-kan-TAR. | conversation: Meus amigos. Meu irmão também vem. Você vai adorar. |  |

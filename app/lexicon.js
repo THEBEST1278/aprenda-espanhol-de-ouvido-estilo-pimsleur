@@ -622,4 +622,7 @@ Object.assign(window.LEXICON, {
   "dijo": { en: "(ele, ela) disse", match: ["disse"] },
   "estaba": { en: "(ele, ela) estava", match: ["estava"] },
   "señor": { en: "um senhor", match: [] },
+  "encargo": { en: "eu deixo com o senhor, eu peço", match: ["queria"] },
+  "marco": { en: "eu disco (um número), eu ligo", match: ["ligo"] },
+  "confirmo": { en: "eu confirmo, eu vou", match: ["confirmo"] },
 });

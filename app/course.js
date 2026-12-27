@@ -104,7 +104,7 @@ window.COURSE = {
       key: 'want-have-can', level: 'A1', title: 'Unidade 5 · Querer, ter, poder',
       items: [
         { id: 'i-want', en: 'eu quero', th: 'quiero', rom: 'KIÊ-rô' },
-        { id: 'id-like-water', en: 'eu queria uma água, por favor', th: 'quisiera un agua, por favor', rom: 'ki-SSIÊ-ra un A-gua, pôr fa-BÔR', parts: [{ th: 'un agua, por favor', rom: 'un A-gua, pôr fa-BÔR' }], note: [{ en: 'Quisiera, eu queria, é a forma educada de pedir alguma coisa.' }] },
+        { id: 'id-like-water', en: 'eu queria uma água, por favor', th: 'le encargo un agua, por favor', rom: 'lê ên-KAR-gô un A-gua, pôr fa-BÔR', parts: [{ th: 'un agua, por favor', rom: 'un A-gua, pôr fa-BÔR' }], note: [{ en: 'Le encargo é como se pede no México, ao pé da letra: deixo com o senhor. Mais suave:' }, { th: 'quisiera un agua, por favor' }] },
         { id: 'dont-want', en: 'não quero', th: 'no quiero', rom: 'nô KIÊ-rô' },
         { id: 'want-coffee', en: 'você quer café?', th: '¿quieres café?', rom: '¿KIÊ-rês ka-FÊ?' },
         { id: 'i-have', en: 'eu tenho', th: 'tengo', rom: 'TÊN-gô' },
@@ -370,7 +370,8 @@ window.COURSE = {
         { id: 'its-me', en: 'sou eu', th: 'soy yo', rom: 'sôi iô' },
         { id: 'hear-me', en: 'você está me ouvindo?', th: '¿me escuchas?', rom: '¿mê ês-KU-tchas?' },
         { id: 'cant-hear', en: 'não estou te ouvindo', th: 'no te escucho', rom: 'nô tê ês-KU-tchô' },
-        { id: 'call-back', en: 'te ligo depois', th: 'te llamo luego', rom: 'tê IA-mô LUÊ-gô' },
+        { id: 'call-back', en: 'te ligo depois', th: 'ahorita te marco', rom: 'a-ô-RI-ta tê MAR-kô',
+          note: [{ en: 'Marcar é discar um número. Também se diz:' }, { th: 'te llamo luego' }] },
         { id: 'send-message', en: 'me manda uma mensagem', th: 'mándame un mensaje', rom: 'MAN-da-mê un mên-SA-hê' },
         { id: 'whatsapp', en: 'pelo WhatsApp', th: 'por WhatsApp', rom: 'pôr UATS-ap' },
         { id: 'talk-later', en: 'a gente se fala depois', th: 'hablamos luego', rom: 'a-BLA-môs LUÊ-gô' },
@@ -524,7 +525,8 @@ window.COURSE = {
         { id: 'hope-so', en: 'tomara', th: 'ojalá', rom: 'ô-ha-LA', note: [{ en: 'Do árabe: se Deus quiser. O português também guardou esta palavra: oxalá.' }] },
         { id: 'cant-sorry', en: 'desculpa, não posso', th: 'perdón, no puedo', rom: 'pêr-DÔN, nô PUÊ-dô' },
         { id: 'next-time', en: 'na próxima', th: 'la próxima', rom: 'la PRÔK-si-ma' },
-        { id: 'count-me-in', en: 'estou dentro, eu vou', th: 'me apunto', rom: 'mê a-PUN-tô' },
+        { id: 'count-me-in', en: 'estou dentro, eu vou', th: 'me apunto', rom: 'mê a-PUN-tô',
+          note: [{ en: 'Ou, para responder a um convite:' }, { th: 'confirmo' }] },
       ],
     },
     {
