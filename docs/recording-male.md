@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 719 of 723 recorded so far.
+For a man: these are the forms a man says. 719 of 739 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -923,3 +923,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `dcbe4dd31e` | corazón | kô-ra-SSÔN | example for ó: coração | yes |
 | `56a08b6dae` | música | MU-ssi-ka | name of ú (letter) | yes |
 | `413b54cff6` | número | NU-mê-rô | example for ú: número | yes |
+
+## Short texts
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `bcd2bfb956` | abierto | a-BIÊR-tô | Placas na cidade: Aberto |  |
+| `dc83b01423` | cerrado hoy | sê-RRA-dô ôi | Placas na cidade: Fechado hoje |  |
+| `0b38ae7555` | salida | sa-LI-da | Placas na cidade: Saída |  |
+| `1d7f53dfb1` | baño | BA-nhô | Placas na cidade: Banheiro |  |
+| `fb430e74e5` | farmacia | far-MA-ssia | Placas na cidade: Farmácia |  |
+| `a604b86418` | ¡hola! perdón, llego tarde. | ¡Ô-la! pêr-DÔN, IÊ-gô TAR-dê. | Um amigo atrasado: Oi! Desculpa, estou atrasado. |  |
+| `ea8963a5c6` | está lloviendo mucho. | ês-TA iô-BIÊN-dô MU-tchô. | Um amigo atrasado: Está chovendo muito. |  |
+| `8f64164d97` | estoy en el camión. | ês-TÔI ên êl ka-MIÔN. | Um amigo atrasado: Estou no ônibus. |  |
+| `653607a518` | llego al café en diez minutos. | IÊ-gô al ka-FÊ ên diês mi-NU-tôs. | Um amigo atrasado: Chego ao café em dez minutos. |  |
+| `3515e495e6` | ¡tengo mucha hambre! ¡hasta luego! | ¡TÊN-gô MU-tcha AM-brê! ¡AS-ta LUÊ-gô! | Um amigo atrasado: Estou com muita fome! Até já! |  |
+| `e6034f169e` | un día, Lupita fue al mercado. | un DI-a, lu-PI-ta fuê al mêr-KA-dô. | A carteira perdida: Um dia, Lupita foi ao mercado. |  |
+| `90cc4bf69f` | de repente dijo: "¿dónde está mi cartera?" | dê rrê-PÊN-tê DI-hô: "¿DÔN-dê ês-TA mi kar-TÊ-ra?" | A carteira perdida: De repente ela disse: “Onde está minha carteira?” |  |
+| `7aa03499da` | estaba muy preocupada. | ês-TA-ba mui prê-ô-ku-PA-da. | A carteira perdida: Ela estava muito preocupada. |  |
+| `58eec6f4b1` | un señor dijo: "¿es su cartera?" | un sê-NHÔR DI-hô: "¿ês su kar-TÊ-ra?" | A carteira perdida: Um homem disse: “Esta é a sua carteira?” |  |
+| `da6a9fe21a` | "¡sí! ¡gracias!", dijo Lupita. | "¡si! ¡GRA-ssias!", DI-hô lu-PI-ta. | A carteira perdida: “Sim! Obrigada!”, disse Lupita. |  |
+| `a534af8794` | al final estaba contenta. "¡gracias a Dios!" | al fi-NAL ês-TA-ba kôn-TÊN-ta. "¡GRA-ssias a diôs!" | A carteira perdida: No final ela estava feliz. “Graças a Deus!” |  |

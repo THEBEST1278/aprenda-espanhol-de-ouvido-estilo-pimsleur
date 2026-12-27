@@ -601,3 +601,25 @@ window.LEXICON = {
   "yo": {"en":"eu","match":["eu"]},
   "zócalo": {"en":"praça principal","match":["praça principal","praça","principal"]},
 };
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "Ana": { en: "Ana (um nome)", match: ["ana"] },
+  "ve": { en: "vá! (a um amigo)", match: ["vá"] },
+  "mercado": { en: "um mercado", match: ["mercado"] },
+  "necesitamos": { en: "precisamos de", match: ["precisamos de"] },
+  "huevos": { en: "ovos", match: ["ovos"] },
+  "compres": { en: "(não) compre", match: ["compre"] },
+  "pescado": { en: "peixe (para comer)", match: ["peixe"] },
+  "buena": { en: "boa", match: ["boa"] },
+  "barata": { en: "barata", match: ["barata"] },
+  "amor": { en: "amor, meu amor", match: ["amor", "meu amor"] },
+  "fiebre": { en: "febre", match: ["febre"] },
+  "toma": { en: "tome, beba", match: ["tome"] },
+  "duerme": { en: "durma; dorme", match: ["durma"] },
+  "vayas": { en: "(não) vá", match: ["vá"] },
+  "Lupita": { en: "Lupita (um nome, de Guadalupe)", match: ["lupita"] },
+  "dijo": { en: "(ele, ela) disse", match: ["disse"] },
+  "estaba": { en: "(ele, ela) estava", match: ["estava"] },
+  "señor": { en: "um senhor", match: [] },
+});
