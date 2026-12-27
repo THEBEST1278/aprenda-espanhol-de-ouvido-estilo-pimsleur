@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Aprenda espanhol de ouvido</title>
   <meta name="description" content="Curso grátis de espanhol do México, de ouvido: escute, lembre em voz alta, treine o ouvido para os sons difíceis, e revise com repetição espaçada.">
-  <link rel="stylesheet" href="app/style.css?v=8">
+  <link rel="stylesheet" href="app/style.css?v=9">
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#b35600">
   <link rel="icon" type="image/png" href="app/icons/icon-192.png">
@@ -87,7 +87,7 @@
           <ol id="todaySteps" class="today-steps"></ol>
         </div>
         <div id="ankiNudge" class="card anki-nudge">
-          <p class="small"><b>Revisão extra com o Anki.</b> Todo este curso também é um baralho do <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki</a>, com o mesmo áudio: mais prática no celular ou no computador, junto com as lições daqui. <a href="https://github.com/THEBEST1278/aprenda-espanhol-de-ouvido-estilo-pimsleur/releases/download/anki/Aprenda-espanhol-de-ouvido.apkg">Baixar o baralho</a> <span class="muted">(18 MB)</span></p>
+          <p class="small"><b>Revisão extra com o Anki.</b> Todo este curso também é um baralho do <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki</a>, com o mesmo áudio: mais prática no celular ou no computador, junto com as lições daqui. <a href="https://github.com/THEBEST1278/aprenda-espanhol-de-ouvido-estilo-pimsleur/releases/download/anki/Aprenda-espanhol-de-ouvido.apkg">Baixar o baralho</a> <span class="muted">(29 MB)</span></p>
           <button id="ankiNudgeHide" class="link" type="button" aria-label="Ocultar">✕</button>
         </div>
         <script>
@@ -130,6 +130,7 @@
       <nav class="seg" role="tablist" aria-label="Lições por nível">
         <button role="tab" data-pane="A1">A1 · Iniciante</button>
         <button role="tab" data-pane="A2">A2 · Básico</button>
+        <button role="tab" data-pane="B1">B1 · Intermediário</button>
       </nav>
       <p class="eyebrow">Conversar · <span id="statTalk">0</span> lições feitas</p>
       <h1 class="next-title" id="talkNext"></h1>
@@ -139,6 +140,7 @@
 
       <div class="pane" data-pane="A1" role="tabpanel"><div id="lessonListA1"></div></div>
       <div class="pane" data-pane="A2" role="tabpanel" hidden><div id="lessonListA2"></div></div>
+      <div class="pane" data-pane="B1" role="tabpanel" hidden><div id="lessonListB1"></div></div>
     </section>
     <section id="song" class="view" hidden>
       <h1>Músicas</h1>
@@ -358,7 +360,7 @@
         <div class="card">
           <h2 class="card-title">Baralho do Anki</h2>
           <p class="small">Quer revisar mais entre as lições? Todas as frases, falas das conversas, frases novas, famílias de palavras e sons deste curso também são um baralho do <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki</a>, com um sub-baralho para cada unidade e as mesmas gravações. Cada frase tem dois cartões: do português para o espanhol e do espanhol para o português. Se você baixar um baralho mais novo, ao importar ele atualiza seus cartões e mantém seu progresso.</p>
-          <p class="small"><a href="https://github.com/THEBEST1278/aprenda-espanhol-de-ouvido-estilo-pimsleur/releases/download/anki/Aprenda-espanhol-de-ouvido.apkg">Baixar o baralho do Anki</a> (uns 18 MB)</p>
+          <p class="small"><a href="https://github.com/THEBEST1278/aprenda-espanhol-de-ouvido-estilo-pimsleur/releases/download/anki/Aprenda-espanhol-de-ouvido.apkg">Baixar o baralho do Anki</a> (uns 29 MB)</p>
         </div>
         <div class="card">
           <h2 class="card-title">Como funciona</h2>
@@ -488,20 +490,20 @@
     <button id="wordCardClose" class="icon wc-close" aria-label="Fechar">✕</button>
     <div id="wordCardBody"></div>
   </div>
-  <script src="app/lang.js?v=8"></script>
-  <script src="app/course.js?v=8"></script>
-  <script src="app/dialogues.js?v=8"></script>
-  <script src="app/songs.js?v=8"></script>
-  <script src="app/letters.js?v=8"></script>
-  <script src="app/audio-manifest.js?v=8"></script>
-  <script src="app/audio-timing.js?v=8"></script>
-  <script src="app/audio-fixed.js?v=8"></script>
-  <script src="app/native-audio.js?v=8"></script>
-  <script src="app/etymology.js?v=8"></script>
-  <script src="app/lexicon.js?v=8"></script>
-  <script src="app/tones.js?v=8"></script>
-  <script src="app/drills.js?v=8"></script>
-  <script src="app/texts.js?v=8"></script>
-  <script src="app/app.js?v=8"></script>
+  <script src="app/lang.js?v=9"></script>
+  <script src="app/course.js?v=9"></script>
+  <script src="app/dialogues.js?v=9"></script>
+  <script src="app/songs.js?v=9"></script>
+  <script src="app/letters.js?v=9"></script>
+  <script src="app/audio-manifest.js?v=9"></script>
+  <script src="app/audio-timing.js?v=9"></script>
+  <script src="app/audio-fixed.js?v=9"></script>
+  <script src="app/native-audio.js?v=9"></script>
+  <script src="app/etymology.js?v=9"></script>
+  <script src="app/lexicon.js?v=9"></script>
+  <script src="app/tones.js?v=9"></script>
+  <script src="app/drills.js?v=9"></script>
+  <script src="app/texts.js?v=9"></script>
+  <script src="app/app.js?v=9"></script>
 </body>
 </html>

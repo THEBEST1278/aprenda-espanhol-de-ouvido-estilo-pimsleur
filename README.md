@@ -36,7 +36,7 @@ narrador em português é a voz do navegador. As novas gravações são feitas e
 
 ## Estado
 
-- **38 unidades, A1 e A2:** 407 frases, 38 conversas, 85 frases novas para ouvir, 6 músicas.
+- **50 unidades, A1, A2 e B1:** 551 frases, 50 conversas, 145 frases novas para ouvir, 12 textos curtos, 6 músicas.
 - Cada frase deve ser revisada por um falante nativo: [docs/REVIEW.md](docs/REVIEW.md).
 
 ## O baralho do Anki

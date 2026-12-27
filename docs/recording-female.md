@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 759 recorded so far.
+For a woman: these are the forms a woman says. 0 of 1193 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -877,6 +877,482 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `ca863ededc` | ¡no manches! ¿y entonces? | ¡nô MAN-tchês! ¿i ên-TÔN-sês? | conversation: Não brinca! E aí? |  |
 | `7a890ccfe2` | entonces tomé un taxi. al final llegué bien. | ên-TÔN-sês tô-MÊ un TAK-si. al fi-NAL iê-GUÊ biên. | conversation: Então peguei um táxi. No final cheguei bem. |  |
 
+## Unidade 39 · Como era antes
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `bde74687d1` | cuando era niña | KUAN-dô Ê-ra NI-nha | quando eu era criança |  |
+| `d282ad1ec4` | era niña | Ê-ra NI-nha | part of: quando eu era criança |  |
+| `06a384fd55` | vivíamos en el campo | bi-BI-a-môs ên êl KAM-pô | nós morávamos no interior |  |
+| `921a0bcf5f` | en el campo | ên êl KAM-pô | part of: nós morávamos no interior |  |
+| `65c52cdd5e` | antes jugaba futbol | AN-tês hu-GA-ba FUT-bôl | antes eu jogava futebol |  |
+| `2237dcdee4` | jugaba futbol | hu-GA-ba FUT-bôl | part of: antes eu jogava futebol |  |
+| `c381c4ac41` | mi abuela cocinaba muy rico | mi a-BUÊ-la kô-ssi-NA-ba mui RRI-kô | minha avó cozinhava muito bem |  |
+| `ed318ac854` | cocinaba muy rico | kô-ssi-NA-ba mui RRI-kô | part of: minha avó cozinhava muito bem |  |
+| `61df22e4fa` | no había internet | nô a-BI-a in-têr-NÊT | não tinha internet |  |
+| `6273f51580` | íbamos al mar cada verano | I-ba-môs al mar KA-da bê-RA-nô | a gente ia à praia todo verão |  |
+| `fc832441c3` | cada verano | KA-da bê-RA-nô | part of: a gente ia à praia todo verão |  |
+| `6cc5517f3b` | ¿cómo eras de niño? | ¿KÔ-mô Ê-ras dê NI-nhô? | como você era quando criança? (to a man) |  |
+| `40ac1202a1` | eras de niño? | Ê-ras dê NI-nhô? | part of: como você era quando criança? |  |
+| `d1b0d5014f` | ¿cómo eras de niña? | ¿KÔ-mô Ê-ras dê NI-nha? | como você era quando criança? (to a woman) |  |
+| `ca2aed7194` | eras de niña? | Ê-ras dê NI-nha? | part of: como você era quando criança? |  |
+| `19d02b91f5` | era muy tímida | Ê-ra mui TI-mi-da | eu era muito tímida |  |
+| `d313f67f82` | muy tímida | mui TI-mi-da | part of: eu era muito tímida |  |
+| `2c020d9a5a` | me gustaban los caballos | mê gus-TA-ban lôs ka-BA-iôs | eu gostava de cavalos |  |
+| `0f57833890` | los caballos | lôs ka-BA-iôs | part of: eu gostava de cavalos |  |
+| `e9bc5a4067` | ya no es así | ia nô ês a-SSI | não é mais assim |  |
+| `32b00f8a83` | es así | ês a-SSI | part of: não é mais assim |  |
+| `4a05b8b060` | ya no fumo |  | example in the note for: não é mais assim |  |
+| `05cb96f645` | me acuerdo de todo | mê a-KUÊR-dô dê TÔ-dô | eu me lembro de tudo |  |
+| `25a20a9252` | de todo | dê TÔ-dô | part of: eu me lembro de tudo |  |
+| `ace36c1251` | todo ha cambiado | TÔ-dô a kam-BIA-dô | tudo mudou |  |
+| `01c7f2a12b` | ha cambiado | a kam-BIA-dô | part of: tudo mudou |  |
+| `dd076662a4` | mira, esta foto es de cuando era niña. | MI-ra, ÊS-ta FÔ-tô ês dê KUAN-dô Ê-ra NI-nha. | conversation: Olha, esta foto é de quando eu era criança. |  |
+| `02e4949f4e` | ¡qué padre! ¿dónde vivían? | ¡kê PA-drê! ¿DÔN-dê bi-BI-an? | conversation: Que legal! Onde vocês moravam? |  |
+| `7daf80db1f` | vivíamos en el campo, con mis abuelos. no había internet ni teléfono. | bi-BI-a-môs ên êl KAM-pô, kôn mis a-BUÊ-lôs. nô a-BI-a in-têr-NÊT ni tê-LÊ-fô-nô. | conversation: A gente morava no interior, com meus avós. Não tinha internet nem telefone. |  |
+| `f37e8bef6e` | ¿y qué hacían? | ¿i kê a-SSI-an? | conversation: E o que vocês faziam? |  |
+| `25fd49e09f` | jugábamos afuera todo el día. íbamos al río y mi abuela cocinaba muy rico. | hu-GA-ba-môs a-FUÊ-ra TÔ-dô êl DI-a. I-ba-môs al RRI-ô i mi a-BUÊ-la kô-ssi-NA-ba mui RRI-kô. | conversation: A gente brincava lá fora o dia todo. Íamos ao rio e minha avó cozinhava muito bem. |  |
+| `b647b0ff99` | ¿y tú? ¿cómo eras de niño? | ¿i tu? ¿KÔ-mô Ê-ras dê NI-nhô? | conversation: E você? Como era quando criança? |  |
+| `afb117c3e0` | era muy tímida, pero me gustaban los caballos. | Ê-ra mui TI-mi-da, PÊ-rô mê gus-TA-ban lôs ka-BA-iôs. | conversation: Eu era muito tímida, mas gostava de cavalos. |  |
+| `694a185591` | ¿y todavía te gustan? | ¿i tô-da-BI-a tê GUS-tan? | conversation: E ainda gosta? |  |
+| `2821e638de` | sí, pero ahora vivo en la ciudad. ya no es así. | si, PÊ-rô a-Ô-ra BI-bô ên la siu-DAD. ia nô ês a-SSI. | conversation: Gosto, mas agora moro na cidade. Não é mais assim. |  |
+| `47fa81099c` | es verdad. todo ha cambiado. | ês bêr-DAD. TÔ-dô a kam-BIA-dô. | conversation: É verdade. Tudo mudou. |  |
+| `842d8695f2` | pero usted se acuerda de todo. | PÊ-rô us-TÊD sê a-KUÊR-da dê TÔ-dô. | conversation: Mas a senhora se lembra de tudo. |  |
+| `5a6555093c` | de todo, gracias a Dios. ven, te enseño más fotos. | dê TÔ-dô, GRA-ssias a diôs. bên, tê ên-SÊ-nhô mas FÔ-tôs. | conversation: De tudo, graças a Deus. Venha, vou te mostrar mais fotos. |  |
+
+## Unidade 40 · O que estava acontecendo
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `4738d2ddda` | estaba cocinando cuando llamaste | ês-TA-ba kô-ssi-NAN-dô KUAN-dô ia-MAS-tê | eu estava cozinhando quando você ligou |  |
+| `428e70c822` | cuando llamaste | KUAN-dô ia-MAS-tê | part of: eu estava cozinhando quando você ligou |  |
+| `0e97236813` | iba a llamarte | I-ba a ia-MAR-tê | eu ia ligar para você |  |
+| `bf89902a6f` | a llamarte | a ia-MAR-tê | part of: eu ia ligar para você |  |
+| `3354ffd4dd` | mientras dormía | MIÊN-tras dôr-MI-a | enquanto eu dormia |  |
+| `569bfa2268` | dormía | dôr-MI-a | part of: enquanto eu dormia |  |
+| `5604d415e7` | se me olvidó | sê mê ôl-bi-DÔ | eu esqueci |  |
+| `39d35edf52` | me olvidó | mê ôl-bi-DÔ | part of: eu esqueci |  |
+| `0b1cb360f4` | se me cayó el celular | sê mê ka-IÔ êl sê-lu-LAR | deixei meu celular cair |  |
+| `d2c5d84b4d` | cayó el celular | ka-IÔ êl sê-lu-LAR | part of: deixei meu celular cair |  |
+| `08342412be` | no sabía | nô sa-BI-a | eu não sabia |  |
+| `9dade6da7f` | sabía | sa-BI-a | part of: eu não sabia |  |
+| `37c4ccfe86` | ¿qué estabas haciendo? | ¿kê ês-TA-bas a-SSIÊN-dô? | o que você estava fazendo? |  |
+| `41d5170dde` | estabas haciendo? | ês-TA-bas a-SSIÊN-dô? | part of: o que você estava fazendo? |  |
+| `fd79b6591e` | me di cuenta muy tarde | mê di KUÊN-ta mui TAR-dê | percebi tarde |  |
+| `660d057a0e` | muy tarde | mui TAR-dê | part of: percebi tarde |  |
+| `dcc20c1b49` | había mucha gente | a-BI-a MU-tcha HÊN-tê | tinha muita gente |  |
+| `331ca27648` | mucha gente | MU-tcha HÊN-tê | part of: tinha muita gente |  |
+| `f9c62bde47` | nadie me dijo | NA-diê mê DI-hô | ninguém me avisou |  |
+| `3eba511e43` | me dijo | mê DI-hô | part of: ninguém me avisou |  |
+| `6b566f865b` | cuando salí, ya no llovía | KUAN-dô sa-LI, ia nô iô-BI-a | quando saí, não chovia mais |  |
+| `0a6633ee8d` | ya no llovía | ia nô iô-BI-a | part of: quando saí, não chovia mais |  |
+| `3dd5fdf83a` | por eso llegué tarde | pôr Ê-ssô iê-GUÊ TAR-dê | foi por isso que cheguei tarde |  |
+| `60599ea88e` | llegué tarde | iê-GUÊ TAR-dê | part of: foi por isso que cheguei tarde |  |
+| `874bfeab31` | ¡por fin! ¿qué estabas haciendo? | ¡pôr fin! ¿kê ês-TA-bas a-SSIÊN-dô? | conversation: Até que enfim! O que você estava fazendo? |  |
+| `698b7f9174` | perdón, iba a llamarte, pero se me cayó el celular. | pêr-DÔN, I-ba a ia-MAR-tê, PÊ-rô sê mê ka-IÔ êl sê-lu-LAR. | conversation: Desculpa, eu ia te ligar, mas deixei o celular cair. |  |
+| `538e9fc669` | ¿en serio? ¿dónde? | ¿ên SÊ-riô? ¿DÔN-dê? | conversation: Sério? Onde? |  |
+| `ee284edf57` | en el metro. había mucha gente y no me di cuenta. | ên êl MÊ-trô. a-BI-a MU-tcha HÊN-tê i nô mê di KUÊN-ta. | conversation: No metrô. Tinha muita gente e eu não percebi. |  |
+| `3d3db58e7d` | ¡no manches! ¿y lo encontraste? | ¡nô MAN-tchês! ¿i lô ên-kôn-TRAS-tê? | conversation: Não brinca! E você encontrou? |  |
+| `09caa65933` | sí. una señora lo vio mientras yo salía. | si. U-na sê-NHÔ-ra lô biô MIÊN-tras iô sa-LI-a. | conversation: Encontrei. Uma senhora viu enquanto eu saía. |  |
+| `bc0f8dae2c` | qué bueno. todavía hay gente buena. | kê BUÊ-nô. tô-da-BI-a ai HÊN-tê BUÊ-na. | conversation: Ainda bem. Ainda tem gente boa. |  |
+| `be143f2a71` | sí, pero por eso llegué tarde. ¿y la película? | si, PÊ-rô pôr Ê-ssô iê-GUÊ TAR-dê. ¿i la pê-LI-ku-la? | conversation: Tem, mas foi por isso que cheguei tarde. E o filme? |  |
+| `9283c35c81` | ya empezó, pero no pasa nada. estaba lloviendo y nadie llegó temprano. | ia êm-pê-SSÔ, PÊ-rô nô PA-ssa NA-da. ês-TA-ba iô-BIÊN-dô i NA-diê iê-GÔ têm-PRA-nô. | conversation: Já começou, mas não tem problema. Estava chovendo e ninguém chegou cedo. |  |
+| `45dac5e1b9` | cuando salí de la casa, ya no llovía. | KUAN-dô sa-LI dê la KA-ssa, ia nô iô-BI-a. | conversation: Quando saí de casa, não chovia mais. |  |
+| `98733fbdea` | ándale, vamos. yo compro las palomitas. | AN-da-lê, BA-môs. iô KÔM-prô las pa-lô-MI-tas. | conversation: Vem, vamos. Eu compro a pipoca. |  |
+
+## Unidade 41 · O que tinha acontecido antes
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `e1ba03f27e` | nunca había visto algo así | NUN-ka a-BI-a BIS-tô AL-gô a-SSI | eu nunca tinha visto uma coisa assim |  |
+| `91fb9ed750` | algo así | AL-gô a-SSI | part of: eu nunca tinha visto uma coisa assim |  |
+| `00f7b0ad8c` | cuando llegué, ya se había ido | KUAN-dô iê-GUÊ, ia sê a-BI-a I-dô | quando cheguei, ele já tinha ido embora |  |
+| `764eb5c1c1` | ya se había ido | ia sê a-BI-a I-dô | part of: quando cheguei, ele já tinha ido embora |  |
+| `fbfa7b8b81` | ya había comido | ia a-BI-a kô-MI-dô | eu já tinha comido |  |
+| `b7497eb6e4` | había comido | a-BI-a kô-MI-dô | part of: eu já tinha comido |  |
+| `9853347787` | había dejado la llave adentro | a-BI-a dê-HA-dô la IA-bê a-DÊN-trô | eu tinha deixado a chave lá dentro |  |
+| `2e453db869` | la llave adentro | la IA-bê a-DÊN-trô | part of: eu tinha deixado a chave lá dentro |  |
+| `cb3fffb04a` | no había cargado el celular | nô a-BI-a kar-GA-dô êl sê-lu-LAR | eu não tinha carregado o celular |  |
+| `d640bfc36b` | cargado el celular | kar-GA-dô êl sê-lu-LAR | part of: eu não tinha carregado o celular |  |
+| `8c145ce4e1` | me lo habías prometido | mê lô a-BI-as prô-mê-TI-dô | você tinha me prometido |  |
+| `4b6e65e441` | habías prometido | a-BI-as prô-mê-TI-dô | part of: você tinha me prometido |  |
+| `f0491d5a68` | habíamos quedado a las seis | a-BI-a-môs kê-DA-dô a las sêis | a gente tinha marcado às seis |  |
+| `7841e481ed` | a las seis | a las sêis | part of: a gente tinha marcado às seis |  |
+| `02014b7cc6` | llevo dos años aquí | IÊ-bô dôs A-nhôs a-KI | estou aqui há dois anos |  |
+| `24ca1a5b76` | dos años aquí | dôs A-nhôs a-KI | part of: estou aqui há dois anos |  |
+| `e97db1a2c7` | hace mucho que no te veo | A-ssê MU-tchô kê nô tê BÊ-ô | faz tempo que não vejo você |  |
+| `8b27bd11e8` | que no te veo | kê nô tê BÊ-ô | part of: faz tempo que não vejo você |  |
+| `00bda935ce` | acabo de llegar | a-KA-bô dê iê-GAR | acabei de chegar |  |
+| `5e822cb2be` | de llegar | dê iê-GAR | part of: acabei de chegar |  |
+| `d620d5a670` | todavía no he terminado | tô-da-BI-a nô ê têr-mi-NA-dô | ainda não terminei |  |
+| `8003c3e318` | no he terminado | nô ê têr-mi-NA-dô | part of: ainda não terminei |  |
+| `0cbead9c70` | ¿cuánto tiempo llevas estudiando español? | ¿KUAN-tô TIÊM-pô IÊ-bas ês-tu-DIAN-dô ês-pa-NHÔL? | há quanto tempo você estuda espanhol? |  |
+| `6e26e8b5e5` | llevas estudiando español? | IÊ-bas ês-tu-DIAN-dô ês-pa-NHÔL? | part of: há quanto tempo você estuda espanhol? |  |
+| `95d2850fd1` | ¡hola! ¡hace mucho que no te veo! | ¡Ô-la! ¡A-ssê MU-tchô kê nô tê BÊ-ô! | conversation: Oi! Faz tempo que não vejo você! |  |
+| `b34e8bc1e7` | ¡qué sorpresa! acabo de llegar a Guadalajara. | ¡kê sôr-PRÊ-ssa! a-KA-bô dê iê-GAR a gua-da-la-HA-ra. | conversation: Que surpresa! Acabei de chegar a Guadalajara. |  |
+| `4475364904` | yo llevo dos años aquí. ¿no te había dicho? | iô IÊ-bô dôs A-nhôs a-KI. ¿nô tê a-BI-a DI-tchô? | conversation: Eu estou aqui há dois anos. Não tinha te contado? |  |
+| `db12112234` | no, no sabía. la última vez, habíamos quedado a las seis… | nô, nô sa-BI-a. la UL-ti-ma bês, a-BI-a-môs kê-DA-dô a las sêis… | conversation: Não, eu não sabia. Da última vez a gente tinha marcado às seis… |  |
+| `d6fe63765e` | ¡ay, sí! y cuando llegué, ya te habías ido. | ¡ai, si! i KUAN-dô iê-GUÊ, ia tê a-BI-as I-dô. | conversation: Ah, é! E quando cheguei, você já tinha ido embora. |  |
+| `6c5d033d28` | te esperé una hora. me lo habías prometido. | tê ês-pê-RÊ U-na Ô-ra. mê lô a-BI-as prô-mê-TI-dô. | conversation: Esperei você uma hora. Você tinha me prometido. |  |
+| `4519b997a5` | perdón. no había cargado el celular y había dejado las llaves adentro. | pêr-DÔN. nô a-BI-a kar-GA-dô êl sê-lu-LAR i a-BI-a dê-HA-dô las IA-bês a-DÊN-trô. | conversation: Desculpa. Eu não tinha carregado o celular e tinha deixado as chaves lá dentro. |  |
+| `daed938eb0` | no te preocupes. ¿ya comiste? | nô tê prê-ô-KU-pês. ¿ia kô-MIS-tê? | conversation: Não se preocupe. Você já comeu? |  |
+| `77b22a7267` | todavía no. ¿conoces las tortas ahogadas? | tô-da-BI-a nô. ¿kô-NÔ-ssês las TÔR-tas a-ô-GA-das? | conversation: Ainda não. Você conhece as tortas ahogadas? |  |
+| `5fe0568aac` | no, nunca las he probado. | nô, NUN-ka las ê prô-BA-dô. | conversation: Não, nunca provei. |  |
+| `16ae686c8e` | entonces vamos. ahora sí, yo invito. | ên-TÔN-sês BA-môs. a-Ô-ra si, iô in-BI-tô. | conversation: Então vamos. Desta vez eu pago. |  |
+
+## Unidade 42 · Desejos e esperanças
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `2f211c2625` | quiero que vengas | KIÊ-rô kê BÊN-gas | quero que você venha |  |
+| `3bf2909cd0` | que vengas | kê BÊN-gas | part of: quero que você venha |  |
+| `99de9fbef5` | espero que estés bien | ês-PÊ-rô kê ês-TÊS biên | espero que você esteja bem |  |
+| `f7098dadfb` | que estés bien | kê ês-TÊS biên | part of: espero que você esteja bem |  |
+| `22f994fb94` | ojalá no llueva | ô-ha-LA nô IUÊ-ba | tomara que não chova |  |
+| `132bf6722a` | no llueva | nô IUÊ-ba | part of: tomara que não chova |  |
+| `4c08b0debe` | necesito que me ayudes | nê-ssê-SSI-tô kê mê a-IU-dês | preciso que você me ajude |  |
+| `b7d1921b4c` | que me ayudes | kê mê a-IU-dês | part of: preciso que você me ajude |  |
+| `bb03e2fd3a` | ¿quieres que te lleve? | ¿KIÊ-rês kê tê IÊ-bê? | quer que eu te leve? |  |
+| `02fb297765` | que te lleve? | kê tê IÊ-bê? | part of: quer que eu te leve? |  |
+| `7707b58f74` | me alegra que estés aquí | mê a-LÊ-gra kê ês-TÊS a-KI | que bom que você está aqui |  |
+| `363d85d74a` | que estés aquí | kê ês-TÊS a-KI | part of: que bom que você está aqui |  |
+| `fc30d9b1c3` | es mejor que descanses | ês mê-HÔR kê dês-KAN-sês | é melhor você descansar |  |
+| `dfd3bcdbb0` | que descanses | kê dês-KAN-sês | part of: é melhor você descansar |  |
+| `3826e9fc1a` | que tengas buen viaje | kê TÊN-gas buên BIA-hê | boa viagem |  |
+| `ea8d4f1cd0` | buen viaje | buên BIA-hê | part of: boa viagem |  |
+| `87ea489e8b` | no quiero que te vayas | nô KIÊ-rô kê tê BA-ias | não quero que você vá embora |  |
+| `9e0fa73fb9` | que te vayas | kê tê BA-ias | part of: não quero que você vá embora |  |
+| `561a3b097b` | dile que me llame | DI-lê kê mê IA-mê | diga para ele me ligar |  |
+| `a9828b491d` | que me llame | kê mê IA-mê | part of: diga para ele me ligar |  |
+| `8a2aead9cd` | para que sepas | PA-ra kê SÊ-pas | só para você saber |  |
+| `ef212c18da` | que sepas | kê SÊ-pas | part of: só para você saber |  |
+| `8aa42f32b9` | ¿ya tienes todo? ¿quieres que te lleve a la terminal? | ¿ia TIÊ-nês TÔ-dô? ¿KIÊ-rês kê tê IÊ-bê a la têr-mi-NAL? | conversation: Pegou tudo? Quer que eu te leve à rodoviária? |  |
+| `26f4372c2c` | sí, por favor. espero que no haya tráfico. | si, pôr fa-BÔR. ês-PÊ-rô kê nô A-ia TRA-fi-kô. | conversation: Quero, por favor. Espero que não tenha trânsito. |  |
+| `631d847386` | ojalá. ¿a qué hora sale el camión? | ô-ha-LA. ¿a kê Ô-ra SA-lê êl ka-MIÔN? | conversation: Tomara. Que horas sai o ônibus? |  |
+| `c949c055f5` | a las nueve. necesito que me ayudes con esta maleta. | a las NUÊ-bê. nê-ssê-SSI-tô kê mê a-IU-dês kôn ÊS-ta ma-LÊ-ta. | conversation: Às nove. Preciso que você me ajude com esta mala. |  |
+| `8aa3d89814` | claro. no quiero que te vayas, ¿eh? | KLA-rô. nô KIÊ-rô kê tê BA-ias, ¿ê? | conversation: Claro. Não quero que você vá embora, viu? |  |
+| `e7e459fa26` | yo tampoco quiero irme. quiero que vengas a visitarme. | iô tam-PÔ-kô KIÊ-rô IR-mê. KIÊ-rô kê BÊN-gas a bi-ssi-TAR-mê. | conversation: Eu também não quero ir. Quero que você venha me visitar. |  |
+| `cea0bf1350` | te lo prometo. mi mamá te hizo unas tortas, para que comas en el camino. | tê lô prô-MÊ-tô. mi ma-MA tê I-ssô U-nas TÔR-tas, PA-ra kê KÔ-mas ên êl ka-MI-nô. | conversation: Prometo. Minha mãe fez uns sanduíches para você comer no caminho. |  |
+| `30262c7bc0` | ¡qué linda! dile que muchas gracias. | ¡kê LIN-da! DI-lê kê MU-tchas GRA-ssias. | conversation: Que amor! Diga a ela muito obrigada. |  |
+| `422aafabef` | llámame cuando llegues, para que no me preocupe. | IA-ma-mê KUAN-dô IÊ-guês, PA-ra kê nô mê prê-ô-KU-pê. | conversation: Me liga quando chegar, para eu não ficar preocupado. |  |
+| `79386f3687` | sí. me alegra mucho que seamos amigos. | si. mê a-LÊ-gra MU-tchô kê sê-A-môs a-MI-gôs. | conversation: Ligo. Estou muito feliz por sermos amigos. |  |
+| `0cbfff7321` | a mí también. ¡que tengas buen viaje! que Dios te cuide. | a mi tam-BIÊN. ¡kê TÊN-gas buên BIA-hê! kê diôs tê KUI-dê. | conversation: Eu também. Boa viagem! Que Deus te guarde. |  |
+
+## Unidade 43 · Dizer o que você pensa
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `95936a9719` | en mi opinión | ên mi ô-pi-NIÔN | na minha opinião |  |
+| `1fd80c115f` | mi opinión | mi ô-pi-NIÔN | part of: na minha opinião |  |
+| `0db15b0465` | me parece que sí | mê pa-RÊ-ssê kê si | acho que sim |  |
+| `5237df4dec` | que sí | kê si | part of: acho que sim |  |
+| `7e1cb16ca0` | me parece que no |  | example in the note for: acho que sim |  |
+| `d742e14473` | no creo que sea buena idea | nô KRÊ-ô kê SÊ-a BUÊ-na i-DÊ-a | não acho que seja uma boa ideia |  |
+| `ad8fbbea8b` | que sea buena idea | kê SÊ-a BUÊ-na i-DÊ-a | part of: não acho que seja uma boa ideia |  |
+| `7d10ac8205` | no estoy de acuerdo contigo | nô ês-TÔI dê a-KUÊR-dô kôn-TI-gô | não concordo com você |  |
+| `ca1864cadf` | de acuerdo contigo | dê a-KUÊR-dô kôn-TI-gô | part of: não concordo com você |  |
+| `7680cce1b7` | depende | dê-PÊN-dê | depende |  |
+| `fe153f5455` | por un lado es bueno, por otro es caro | pôr un LA-dô ês BUÊ-nô, pôr Ô-trô ês KA-rô | por um lado é bom, por outro é caro |  |
+| `bbba94fd84` | por otro es caro | pôr Ô-trô ês KA-rô | part of: por um lado é bom, por outro é caro |  |
+| `99dd2800aa` | estoy segura | ês-TÔI sê-GU-ra | tenho certeza |  |
+| `2cd0ed60fa` | es verdad, pero no es tan fácil | ês bêr-DAD, PÊ-rô nô ês tan FA-ssil | é verdade, mas não é tão fácil |  |
+| `9e022732d5` | no es tan fácil | nô ês tan FA-ssil | part of: é verdade, mas não é tão fácil |  |
+| `8d64a4ee37` | dudo que venga | DU-dô kê BÊN-ga | duvido que ele venha |  |
+| `225d579d73` | que venga | kê BÊN-ga | part of: duvido que ele venha |  |
+| `b8d63345e1` | aunque sea difícil | AUN-kê SÊ-a di-FI-ssil | mesmo que seja difícil |  |
+| `f72a873d6f` | sea difícil | SÊ-a di-FI-ssil | part of: mesmo que seja difícil |  |
+| `f260c76f34` | cambié de opinión | kam-BIÊ dê ô-pi-NIÔN | mudei de ideia |  |
+| `ce34ecf18e` | de opinión | dê ô-pi-NIÔN | part of: mudei de ideia |  |
+| `d30e02770b` | vale la pena intentarlo | BA-lê la PÊ-na in-tên-TAR-lô | vale a pena tentar |  |
+| `56e94dfd34` | la pena intentarlo | la PÊ-na in-tên-TAR-lô | part of: vale a pena tentar |  |
+| `88da3605f5` | ¿tú qué piensas? ¿es mejor vivir en la ciudad o en un pueblo? | ¿tu kê PIÊN-sas? ¿ês mê-HÔR bi-BIR ên la siu-DAD ô ên un PUÊ-blô? | conversation: O que você acha? É melhor morar na cidade grande ou numa cidadezinha? |  |
+| `7bab9aac3f` | depende. en mi opinión, un pueblo es más tranquilo. | dê-PÊN-dê. ên mi ô-pi-NIÔN, un PUÊ-blô ês mas tran-KI-lô. | conversation: Depende. Na minha opinião, uma cidadezinha é mais tranquila. |  |
+| `d6171b900d` | no estoy de acuerdo contigo. en un pueblo no hay trabajo. | nô ês-TÔI dê a-KUÊR-dô kôn-TI-gô. ên un PUÊ-blô nô ai tra-BA-hô. | conversation: Não concordo com você. Numa cidadezinha não tem trabalho. |  |
+| `da06d80429` | es verdad, pero no creo que sea tan difícil. hoy muchos trabajan desde su casa. | ês bêr-DAD, PÊ-rô nô KRÊ-ô kê SÊ-a tan di-FI-ssil. ôi MU-tchôs tra-BA-han DÊS-dê su KA-ssa. | conversation: É verdade, mas não acho que seja tão difícil. Hoje muita gente trabalha de casa. |  |
+| `76c173cf7b` | por un lado, sí. por otro, el internet es malo. | pôr un LA-dô, si. pôr Ô-trô, êl in-têr-NÊT ês MA-lô. | conversation: Por um lado, sim. Por outro, a internet é ruim. |  |
+| `20eda16952` | ¿seguro? en el pueblo de mi tía funciona muy bien. | ¿sê-GU-rô? ên êl PUÊ-blô dê mi TI-a fun-SIÔ-na mui biên. | conversation: Tem certeza? Na cidadezinha da minha tia funciona muito bem. |  |
+| `7dc874937c` | bueno, me parece que tienes razón. ¿y no te aburres? | BUÊ-nô, mê pa-RÊ-ssê kê TIÊ-nês rra-SSÔN. ¿i nô tê a-BU-rrês? | conversation: Bom, acho que você tem razão. E você não fica entediado? |  |
+| `0970bf03e7` | no. la gente platica, todos se conocen. | nô. la HÊN-tê pla-TI-ka, TÔ-dôs sê kô-NÔ-ssên. | conversation: Não. As pessoas conversam, todo mundo se conhece. |  |
+| `9f0de1c68d` | ¡eso es lo malo! todos saben todo. | ¡Ê-ssô ês lô MA-lô! TÔ-dôs SA-bên TÔ-dô. | conversation: Esse é o problema! Todo mundo sabe de tudo. |  |
+| `566abd4add` | ¡ja, ja! eso sí. pero vale la pena intentarlo. | ¡ha, ha! Ê-ssô si. PÊ-rô BA-lê la PÊ-na in-tên-TAR-lô. | conversation: Haha! É verdade. Mas vale a pena tentar. |  |
+| `d8999c653e` | quizás cambio de opinión. ¡pero solo por la comida! | ki-SSAS KAM-biô dê ô-pi-NIÔN. ¡PÊ-rô SÔ-lô pôr la kô-MI-da! | conversation: Talvez eu mude de ideia. Mas só pela comida! |  |
+
+## Unidade 44 · Se eu pudesse
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `0ff817e74f` | si tuviera tiempo, iría | si tu-BIÊ-ra TIÊM-pô, i-RI-a | se eu tivesse tempo, eu iria |  |
+| `e6ee18dc3e` | iría | i-RI-a | part of: se eu tivesse tempo, eu iria |  |
+| `915082bc7a` | si yo fuera tú | si iô FUÊ-ra tu | se eu fosse você |  |
+| `94b06f973a` | fuera tú | FUÊ-ra tu | part of: se eu fosse você |  |
+| `6118a1d714` | yo que tú |  | example in the note for: se eu fosse você |  |
+| `0722da750d` | me gustaría viajar más | mê gus-ta-RI-a bia-HAR mas | eu gostaria de viajar mais |  |
+| `2f04e85dc5` | viajar más | bia-HAR mas | part of: eu gostaria de viajar mais |  |
+| `212425d146` | ¿qué harías tú? | ¿kê a-RI-as tu? | o que você faria? |  |
+| `e05d66a802` | harías tú? | a-RI-as tu? | part of: o que você faria? |  |
+| `488321e9f4` | si pudiera, viviría aquí | si pu-DIÊ-ra, bi-bi-RI-a a-KI | se eu pudesse, moraria aqui |  |
+| `648054a8a6` | viviría aquí | bi-bi-RI-a a-KI | part of: se eu pudesse, moraria aqui |  |
+| `c62715dc3a` | ojalá pudiera ir | ô-ha-LA pu-DIÊ-ra ir | quem dera eu pudesse ir |  |
+| `25bfbf91db` | pudiera ir | pu-DIÊ-ra ir | part of: quem dera eu pudesse ir |  |
+| `4918701b33` | deberías descansar | dê-bê-RI-as dês-kan-SAR | você deveria descansar |  |
+| `52a9a2ad7e` | podríamos ir juntos | pô-DRI-a-môs ir HUN-tôs | a gente poderia ir junto |  |
+| `d6c6f1ad2f` | ir juntos | ir HUN-tôs | part of: a gente poderia ir junto |  |
+| `daad9818e4` | si me hubieras dicho | si mê u-BIÊ-ras DI-tchô | se você tivesse me contado |  |
+| `408c398f11` | me hubieras dicho | mê u-BIÊ-ras DI-tchô | part of: se você tivesse me contado |  |
+| `9dda569dd1` | hubiera sido mejor | u-BIÊ-ra SI-dô mê-HÔR | teria sido melhor |  |
+| `2c0ffe7f25` | sido mejor | SI-dô mê-HÔR | part of: teria sido melhor |  |
+| `b059864349` | si hace sol, vamos al parque | si A-ssê sôl, BA-môs al PAR-kê | se fizer sol, vamos ao parque |  |
+| `64b0c1b6c1` | vamos al parque | BA-môs al PAR-kê | part of: se fizer sol, vamos ao parque |  |
+| `57443732b2` | sería genial | sê-RI-a hê-NIAL | seria ótimo |  |
+| `288c795466` | si tuvieras un millón de pesos, ¿qué harías? | si tu-BIÊ-ras un mi-IÔN dê PÊ-ssôs, ¿kê a-RI-as? | conversation: Se você tivesse um milhão de pesos, o que faria? |  |
+| `f7a47c956d` | ¡uy! primero, viajaría por todo México. | ¡ui! pri-MÊ-rô, bia-ha-RI-a pôr TÔ-dô MÊ-hi-kô. | conversation: Nossa! Primeiro eu viajaria pelo México todo. |  |
+| `774f9e3f4d` | ¿y a dónde irías? | ¿i a DÔN-dê i-RI-as? | conversation: E para onde você iria? |  |
+| `5b38518d4e` | si pudiera, viviría un año en Oaxaca, cerca del mar. | si pu-DIÊ-ra, bi-bi-RI-a un A-nhô ên ua-HA-ka, SÊR-ka dêl mar. | conversation: Se eu pudesse, moraria um ano em Oaxaca, perto do mar. |  |
+| `932c7b2387` | si yo fuera tú, compraría una casa. | si iô FUÊ-ra tu, kôm-pra-RI-a U-na KA-ssa. | conversation: Se eu fosse você, compraria uma casa. |  |
+| `53d29d1938` | sería genial. ¿y tú qué harías? | sê-RI-a hê-NIAL. ¿i tu kê a-RI-as? | conversation: Seria ótimo. E você, o que faria? |  |
+| `380e2d0fd9` | le compraría una casa a mi mamá. y ayudaría a la gente de mi iglesia. | lê kôm-pra-RI-a U-na KA-ssa a mi ma-MA. i a-iu-da-RI-a a la HÊN-tê dê mi i-GLÊ-ssia. | conversation: Eu compraria uma casa para minha mãe. E ajudaria as pessoas da minha igreja. |  |
+| `ded2267f7c` | qué bonito. deberías escribir eso. | kê bô-NI-tô. dê-bê-RI-as ês-kri-BIR Ê-ssô. | conversation: Que bonito. Você deveria escrever isso. |  |
+| `356c92fe8b` | ¿y trabajarías? | ¿i tra-ba-ha-RI-as? | conversation: E você trabalharia? |  |
+| `582296f89b` | sí, pero menos. me gustaría tener más tiempo. | si, PÊ-rô MÊ-nôs. mê gus-ta-RI-a tê-NÊR mas TIÊM-pô. | conversation: Sim, mas menos. Eu gostaria de ter mais tempo. |  |
+| `0d94dd9429` | pues no tenemos un millón, pero si hace sol el sábado, podríamos ir a la playa. | puês nô tê-NÊ-môs un mi-IÔN, PÊ-rô si A-ssê sôl êl SA-ba-dô, pô-DRI-a-môs ir a la PLA-ia. | conversation: Bom, a gente não tem um milhão, mas se fizer sol no sábado, a gente poderia ir à praia. |  |
+| `1f313ba8d5` | ¡sobres! eso sí se puede. | ¡SÔ-brês! Ê-ssô si sê PUÊ-dê. | conversation: Fechado! Isso dá. |  |
+
+## Unidade 45 · Alugar um lugar
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `4d25a112db` | busco un departamento | BUS-kô un dê-par-ta-MÊN-tô | estou procurando um apartamento |  |
+| `4bfdf1e72c` | un departamento | un dê-par-ta-MÊN-tô | part of: estou procurando um apartamento |  |
+| `c4bcc6e4be` | ¿cuánto es la renta al mes? | ¿KUAN-tô ês la RRÊN-ta al mês? | quanto é o aluguel por mês? |  |
+| `844a2ad7f3` | la renta al mes? | la RRÊN-ta al mês? | part of: quanto é o aluguel por mês? |  |
+| `ac30cd017a` | ¿está amueblado? | ¿ês-TA a-muê-BLA-dô? | é mobiliado? |  |
+| `6e977308ff` | ¿los servicios están incluidos? | ¿lôs sêr-BI-ssiôs ês-TAN in-KLUI-dôs? | as contas estão incluídas? |  |
+| `e40d02c1d6` | están incluidos? | ês-TAN in-KLUI-dôs? | part of: as contas estão incluídas? |  |
+| `45c9df82a8` | ¿cuánto piden de depósito? | ¿KUAN-tô PI-dên dê dê-PÔ-ssi-tô? | quanto vocês pedem de caução? |  |
+| `d6a80fe78e` | de depósito? | dê dê-PÔ-ssi-tô? | part of: quanto vocês pedem de caução? |  |
+| `af0d6bd729` | ¿cuándo puedo verlo? | ¿KUAN-dô PUÊ-dô BÊR-lô? | quando posso ver? |  |
+| `352a7eefc7` | puedo verlo? | PUÊ-dô BÊR-lô? | part of: quando posso ver? |  |
+| `d51438c210` | tiene dos recámaras | TIÊ-nê dôs rrê-KA-ma-ras | tem dois quartos |  |
+| `9a823a502e` | dos recámaras | dôs rrê-KA-ma-ras | part of: tem dois quartos |  |
+| `b1591a194a` | hay mucho ruido | ai MU-tchô RRUI-dô | tem muito barulho |  |
+| `701588ec83` | mucho ruido | MU-tchô RRUI-dô | part of: tem muito barulho |  |
+| `4801c8434b` | ¿aceptan mascotas? | ¿a-SSÊP-tan mas-KÔ-tas? | aceitam animais? |  |
+| `0766261ce7` | se descompuso el refri | sê dês-kôm-PU-ssô êl RRÊ-fri | a geladeira quebrou |  |
+| `c3ec6c1e2e` | el refri | êl RRÊ-fri | part of: a geladeira quebrou |  |
+| `ada3e94877` | quiero que lo arreglen | KIÊ-rô kê lô a-RRÊ-glên | quero que vocês consertem |  |
+| `b1be55ce5f` | que lo arreglen | kê lô a-RRÊ-glên | part of: quero que vocês consertem |  |
+| `54d5be9311` | quiero leer el contrato antes de firmar | KIÊ-rô lê-ÊR êl kôn-TRA-tô AN-tês dê fir-MAR | quero ler o contrato antes de assinar |  |
+| `e023dae1ff` | antes de firmar | AN-tês dê fir-MAR | part of: quero ler o contrato antes de assinar |  |
+| `88ea73749f` | buenas tardes. llamo por el departamento. ¿todavía está disponible? | BUÊ-nas TAR-dês. IA-mô pôr êl dê-par-ta-MÊN-tô. ¿tô-da-BI-a ês-TA dis-pô-NI-blê? | conversation: Boa tarde. Estou ligando por causa do apartamento. Ainda está disponível? |  |
+| `167885aacd` | sí, todavía. tiene dos recámaras y un baño. | si, tô-da-BI-a. TIÊ-nê dôs rrê-KA-ma-ras i un BA-nhô. | conversation: Ainda está. Tem dois quartos e um banheiro. |  |
+| `c33c4c67de` | nueve mil pesos. y pedimos un mes de depósito. | NUÊ-bê mil PÊ-ssôs. i pê-DI-môs un mês dê dê-PÔ-ssi-tô. | conversation: Nove mil pesos. E pedimos um mês de caução. |  |
+| `4018cd791b` | el agua sí. la luz y el gas, no. | êl A-gua si. la lus i êl gas, nô. | conversation: A água, sim. A luz e o gás, não. |  |
+| `66b79dc0bc` | ¿está amueblado? ¿y aceptan mascotas? tengo un gato. | ¿ês-TA a-muê-BLA-dô? ¿i a-SSÊP-tan mas-KÔ-tas? TÊN-gô un GA-tô. | conversation: É mobiliado? E aceitam animais? Tenho um gato. |  |
+| `c9b2b6f506` | tiene estufa y refri. un gato está bien, pero perros no. | TIÊ-nê ês-TU-fa i RRÊ-fri. un GA-tô ês-TA biên, PÊ-rô PÊ-rrôs nô. | conversation: Tem fogão e geladeira. Um gato tudo bem, mas cachorro não. |  |
+| `bb5f6b2d63` | perfecto. ¿es una calle tranquila? me cuesta dormir si hay mucho ruido. | pêr-FÊK-tô. ¿ês U-na KA-iê tran-KI-la? mê KUÊS-ta dôr-MIR si ai MU-tchô RRUI-dô. | conversation: Perfeito. A rua é tranquila? Tenho dificuldade para dormir com barulho. |  |
+| `018f4e663e` | muy tranquila. ¿quiere venir a verlo? | mui tran-KI-la. ¿KIÊ-rê bê-NIR a BÊR-lô? | conversation: Muito tranquila. Quer vir ver? |  |
+| `2fbe61fe70` | sí. ¿puedo verlo mañana en la tarde? | si. ¿PUÊ-dô BÊR-lô ma-NHA-na ên la TAR-dê? | conversation: Quero. Posso ver amanhã à tarde? |  |
+| `bf89f356cd` | claro, a las cinco. le mando la dirección por WhatsApp. | KLA-rô, a las SIN-kô. lê MAN-dô la di-rêk-SIÔN pôr UATS-ap. | conversation: Claro, às cinco. Mando o endereço pelo WhatsApp. |  |
+
+## Unidade 46 · Trabalho e entrevistas
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `2717bca5f1` | busco trabajo | BUS-kô tra-BA-hô | estou procurando emprego |  |
+| `36309edfdf` | tengo una entrevista mañana | TÊN-gô U-na ên-trê-BIS-ta ma-NHA-na | tenho uma entrevista amanhã |  |
+| `c21e25bf07` | una entrevista mañana | U-na ên-trê-BIS-ta ma-NHA-na | part of: tenho uma entrevista amanhã |  |
+| `0082065d60` | tengo experiencia en ventas | TÊN-gô êks-pê-RIÊN-sia ên BÊN-tas | tenho experiência em vendas |  |
+| `00d24824ee` | en ventas | ên BÊN-tas | part of: tenho experiência em vendas |  |
+| `6d77bcffc4` | trabajé tres años en un banco | tra-ba-HÊ três A-nhôs ên un BAN-kô | trabalhei três anos num banco |  |
+| `9e3d029f2b` | en un banco | ên un BAN-kô | part of: trabalhei três anos num banco |  |
+| `f47b4055bd` | aprendo rápido | a-PRÊN-dô RRA-pi-dô | aprendo rápido |  |
+| `709835a33d` | ¿cuál es el horario? | ¿kual ês êl ô-RA-riô? | qual é o horário? |  |
+| `b8c87947c4` | el horario? | êl ô-RA-riô? | part of: qual é o horário? |  |
+| `114a0caf49` | ¿cuánto pagan? | ¿KUAN-tô PA-gan? | quanto vocês pagam? |  |
+| `348363f84a` | me llevo bien con la gente | mê IÊ-bô biên kôn la HÊN-tê | eu me dou bem com as pessoas |  |
+| `7c65d39aa1` | con la gente | kôn la HÊN-tê | part of: eu me dou bem com as pessoas |  |
+| `1534019f16` | ¿cuándo podría empezar? | ¿KUAN-dô pô-DRI-a êm-pê-SSAR? | quando eu poderia começar? |  |
+| `a9e71b7585` | podría empezar? | pô-DRI-a êm-pê-SSAR? | part of: quando eu poderia começar? |  |
+| `70b0a74d0a` | renuncié a mi trabajo | rrê-nun-SIÊ a mi tra-BA-hô | pedi demissão |  |
+| `8509ffd10d` | a mi trabajo | a mi tra-BA-hô | part of: pedi demissão |  |
+| `68192b7920` | tenemos una junta a las diez | tê-NÊ-môs U-na HUN-ta a las diês | temos uma reunião às dez |  |
+| `132b53fd75` | a las diez | a las diês | part of: temos uma reunião às dez |  |
+| `26fd10878a` | estoy a cargo de un equipo | ês-TÔI a KAR-gô dê un ê-KI-pô | sou responsável por uma equipe |  |
+| `5fa14ccf3d` | de un equipo | dê un ê-KI-pô | part of: sou responsável por uma equipe |  |
+| `9a50d55e36` | buenos días. siéntese, por favor. cuénteme de usted. | BUÊ-nôs DI-as. SIÊN-tê-ssê, pôr fa-BÔR. KUÊN-tê-mê dê us-TÊD. | conversation: Bom dia. Sente-se, por favor. Fale um pouco de você. |  |
+| `15dbf84fd7` | gracias. trabajé tres años en un hotel y tengo experiencia en ventas. | GRA-ssias. tra-ba-HÊ três A-nhôs ên un ô-TÊL i TÊN-gô êks-pê-RIÊN-sia ên BÊN-tas. | conversation: Obrigada. Trabalhei três anos num hotel e tenho experiência em vendas. |  |
+| `e151b74b0e` | ¿y por qué quiere trabajar con nosotros? | ¿i pôr KÊ KIÊ-rê tra-ba-HAR kôn nô-SSÔ-trôs? | conversation: E por que você quer trabalhar com a gente? |  |
+| `dceb271581` | porque me llevo bien con la gente y me gusta ayudar. | PÔR-kê mê IÊ-bô biên kôn la HÊN-tê i mê GUS-ta a-iu-DAR. | conversation: Porque me dou bem com as pessoas e gosto de ajudar. |  |
+| `cf4704108c` | muy bien. ¿habla inglés? | mui biên. ¿A-bla in-GLÊS? | conversation: Muito bem. Você fala inglês? |  |
+| `b10cbb535d` | sí, y español. todavía cometo errores, pero aprendo rápido. | si, i ês-pa-NHÔL. tô-da-BI-a kô-MÊ-tô ê-RRÔ-rês, PÊ-rô a-PRÊN-dô RRA-pi-dô. | conversation: Falo, e espanhol. Ainda cometo erros, mas aprendo rápido. |  |
+| `f7bf0eabb6` | habla muy bien. ¿por qué renunció a su trabajo? | A-bla mui biên. ¿pôr KÊ rrê-nun-SIÔ a su tra-BA-hô? | conversation: Você fala muito bem. Por que pediu demissão? |  |
+| `c1b15bee6e` | porque me mudé a esta ciudad. ¿cuál es el horario? | PÔR-kê mê mu-DÊ a ÊS-ta siu-DAD. ¿kual ês êl ô-RA-riô? | conversation: Porque me mudei para esta cidade. Qual é o horário? |  |
+| `c80c146e6b` | de ocho a cuatro, de lunes a viernes. a veces, un sábado. | dê Ô-tchô a KUA-trô, dê LU-nês a BIÊR-nês. a BÊ-ssês, un SA-ba-dô. | conversation: Das oito às quatro, de segunda a sexta. Às vezes um sábado. |  |
+| `5f25ff15a5` | me parece bien. ¿y cuánto pagan? | mê pa-RÊ-ssê biên. ¿i KUAN-tô PA-gan? | conversation: Parece bom. E quanto vocês pagam? |  |
+| `c741a4a48f` | doce mil al mes para empezar. ¿cuándo podría empezar usted? | DÔ-ssê mil al mês PA-ra êm-pê-SSAR. ¿KUAN-dô pô-DRI-a êm-pê-SSAR us-TÊD? | conversation: Doze mil por mês, para começar. Quando você poderia começar? |  |
+| `f3f1f5998c` | la próxima semana, si quieren. | la PRÔK-si-ma sê-MA-na, si KIÊ-rên. | conversation: Na próxima semana, se quiserem. |  |
+| `2231f82ea5` | perfecto. le avisamos mañana. | pêr-FÊK-tô. lê a-bi-SSA-môs ma-NHA-na. | conversation: Perfeito. Amanhã avisamos você. |  |
+
+## Unidade 47 · Quando algo dá errado
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `e0388da3e0` | quisiera hablar con el gerente | ki-SSIÊ-ra a-BLAR kôn êl hê-RÊN-tê | eu gostaria de falar com o gerente |  |
+| `26a7dc668e` | con el gerente | kôn êl hê-RÊN-tê | part of: eu gostaria de falar com o gerente |  |
+| `074ccea9ed` | tengo una queja | TÊN-gô U-na KÊ-ha | tenho uma reclamação |  |
+| `8cb8d1a63f` | una queja | U-na KÊ-ha | part of: tenho uma reclamação |  |
+| `6d5e0bee4c` | esto no es lo que pedí | ÊS-tô nô ês lô kê pê-DI | isto não é o que eu pedi |  |
+| `6754c5da5b` | lo que pedí | lô kê pê-DI | part of: isto não é o que eu pedi |  |
+| `84cdffc7dd` | lo que quiero |  | example in the note for: isto não é o que eu pedi |  |
+| `145d5331b4` | me cobraron de más | mê kô-BRA-rôn dê mas | me cobraram a mais |  |
+| `7334e6ddde` | de más | dê mas | part of: me cobraram a mais |  |
+| `81b6014267` | quiero que me devuelvan mi dinero | KIÊ-rô kê mê dê-BUÊL-ban mi di-NÊ-rô | quero meu dinheiro de volta |  |
+| `eb1cfcd394` | que me devuelvan mi dinero | kê mê dê-BUÊL-ban mi di-NÊ-rô | part of: quero meu dinheiro de volta |  |
+| `eb0d0f8623` | llevo una hora esperando | IÊ-bô U-na Ô-ra ês-pê-RAN-dô | estou esperando há uma hora |  |
+| `513721cfcc` | una hora esperando | U-na Ô-ra ês-pê-RAN-dô | part of: estou esperando há uma hora |  |
+| `5ff3fb0b28` | hubo un malentendido | U-bô un ma-lên-tên-DI-dô | houve um mal-entendido |  |
+| `0b4f24a342` | un malentendido | un ma-lên-tên-DI-dô | part of: houve um mal-entendido |  |
+| `417d43b73d` | ¿me lo puede cambiar? | ¿mê lô PUÊ-dê kam-BIAR? | vocês podem trocar para mim? |  |
+| `95ae95541e` | puede cambiar? | PUÊ-dê kam-BIAR? | part of: vocês podem trocar para mim? |  |
+| `cfb24513df` | llegó roto | iê-GÔ RRÔ-tô | chegou quebrado |  |
+| `ce058af709` | aquí tengo el recibo | a-KI TÊN-gô êl rrê-SSI-bô | estou com o recibo aqui |  |
+| `3d9fe7ff10` | el recibo | êl rrê-SSI-bô | part of: estou com o recibo aqui |  |
+| `d53022af4a` | ¿cómo lo podemos resolver? | ¿KÔ-mô lô pô-DÊ-môs rrê-ssôl-BÊR? | como podemos resolver? |  |
+| `41512bbf29` | podemos resolver? | pô-DÊ-môs rrê-ssôl-BÊR? | part of: como podemos resolver? |  |
+| `2f23496de2` | gracias por su paciencia | GRA-ssias pôr su pa-SSIÊN-sia | obrigada pela paciência |  |
+| `0ac8f10440` | por su paciencia | pôr su pa-SSIÊN-sia | part of: obrigada pela paciência |  |
+| `efb86b58de` | buenas tardes, ¿en qué le puedo ayudar? | BUÊ-nas TAR-dês, ¿ên kê lê PUÊ-dô a-iu-DAR? | conversation: Boa tarde, posso ajudar? |  |
+| `a382ecd8bf` | buenas tardes. compré estos audífonos ayer y no funcionan. | BUÊ-nas TAR-dês. kôm-PRÊ ÊS-tôs au-DI-fô-nôs a-IÊR i nô fun-SIÔ-nan. | conversation: Boa tarde. Ontem comprei este fone e ele não funciona. |  |
+| `cb95cdc98d` | qué raro. ¿los cargó? | kê RRA-rô. ¿lôs kar-GÔ? | conversation: Que estranho. Você carregou? |  |
+| `7f8de82238` | sí, toda la noche. aquí tengo el recibo. | si, TÔ-da la NÔ-tchê. a-KI TÊN-gô êl rrê-SSI-bô. | conversation: Carreguei, a noite toda. Estou com o recibo aqui. |  |
+| `ad5382f614` | a ver… mire, este no es el recibo de los audífonos. | a bêr… MI-rê, ÊS-tê nô ês êl rrê-SSI-bô dê lôs au-DI-fô-nôs. | conversation: Vamos ver… olhe, este não é o recibo do fone. |  |
+| `e0708b6b54` | ay, perdón. es este. y creo que también me cobraron de más. | ai, pêr-DÔN. ês ÊS-tê. i KRÊ-ô kê tam-BIÊN mê kô-BRA-rôn dê mas. | conversation: Ah, desculpe. É este. E acho que também me cobraram a mais. |  |
+| `3bba1a206e` | tiene razón, hubo un error. una disculpa. | TIÊ-nê rra-SSÔN, U-bô un ê-RRÔR. U-na dis-KUL-pa. | conversation: Tem razão, houve um erro. Peço desculpas. |  |
+| `8216a98687` | no se preocupe. ¿cómo lo podemos resolver? | nô sê prê-ô-KU-pê. ¿KÔ-mô lô pô-DÊ-môs rrê-ssôl-BÊR? | conversation: Não se preocupe. Como podemos resolver? |  |
+| `af22f353f0` | se los cambio por unos nuevos, o le devuelvo su dinero. | sê lôs KAM-biô pôr U-nôs NUÊ-bôs, ô lê dê-BUÊL-bô su di-NÊ-rô. | conversation: Eu troco por um novo ou devolvo seu dinheiro. |  |
+| `16074fe541` | prefiero que me los cambie, por favor. | prê-FIÊ-rô kê mê lôs KAM-biê, pôr fa-BÔR. | conversation: Prefiro que troque, por favor. |  |
+| `e797de5494` | claro que sí. aquí tiene. gracias por su paciencia. | KLA-rô kê si. a-KI TIÊ-nê. GRA-ssias pôr su pa-SSIÊN-sia. | conversation: Claro. Aqui está. Obrigada pela paciência. |  |
+| `7f2c9d0d93` | gracias a usted. ¡ojalá que estos funcionen! | GRA-ssias a us-TÊD. ¡ô-ha-LA kê ÊS-tôs fun-SIÔ-nên! | conversation: Obrigada a você. Tomara que este funcione! |  |
+
+## Unidade 48 · No médico
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `0ba1624b37` | tengo una cita con el doctor | TÊN-gô U-na SI-ta kôn êl dôk-TÔR | tenho consulta com o médico |  |
+| `264317df7e` | con el doctor | kôn êl dôk-TÔR | part of: tenho consulta com o médico |  |
+| `5f4c2edc03` | ¿desde cuándo le duele? | ¿DÊS-dê KUAN-dô lê DUÊ-lê? | desde quando está doendo? |  |
+| `ba56917387` | le duele? | lê DUÊ-lê? | part of: desde quando está doendo? |  |
+| `22ed39d6fa` | me duele desde ayer | mê DUÊ-lê DÊS-dê a-IÊR | está doendo desde ontem |  |
+| `cd3e028e37` | desde ayer | DÊS-dê a-IÊR | part of: está doendo desde ontem |  |
+| `b7435fb2fc` | tengo tos y fiebre | TÊN-gô tôs i FIÊ-brê | estou com tosse e febre |  |
+| `9edfb8fa76` | tos y fiebre | tôs i FIÊ-brê | part of: estou com tosse e febre |  |
+| `8960ea12ed` | estoy mareada | ês-TÔI ma-rê-A-da | estou tonta |  |
+| `b5c87e55aa` | me torcí el tobillo | mê tôr-SI êl tô-BI-iô | torci o tornozelo |  |
+| `eb1a37a2df` | el tobillo | êl tô-BI-iô | part of: torci o tornozelo |  |
+| `78065f3a92` | me cuesta respirar | mê KUÊS-ta rrês-pi-RAR | estou com dificuldade para respirar |  |
+| `b698581c5a` | cuesta respirar | KUÊS-ta rrês-pi-RAR | part of: estou com dificuldade para respirar |  |
+| `a3f3f1a4f6` | me cuesta entender |  | example in the note for: estou com dificuldade para respirar |  |
+| `3500840424` | ¿es grave? | ¿ês GRA-bê? | é grave? |  |
+| `9677b9c970` | tome una pastilla cada ocho horas | TÔ-mê U-na pas-TI-ia KA-da Ô-tchô Ô-ras | tome um comprimido a cada oito horas |  |
+| `f1dc5ee19d` | cada ocho horas | KA-da Ô-tchô Ô-ras | part of: tome um comprimido a cada oito horas |  |
+| `ff0982e326` | estoy tomando antibióticos | ês-TÔI tô-MAN-dô an-ti-BIÔ-ti-kôs | estou tomando antibiótico |  |
+| `2852b917f4` | tomando antibióticos | tô-MAN-dô an-ti-BIÔ-ti-kôs | part of: estou tomando antibiótico |  |
+| `7ce3500c5c` | me siento mucho mejor | mê SIÊN-tô MU-tchô mê-HÔR | estou me sentindo muito melhor |  |
+| `8b38a0dcb9` | mucho mejor | MU-tchô mê-HÔR | part of: estou me sentindo muito melhor |  |
+| `3aa6eb6ec5` | tengo seguro médico | TÊN-gô sê-GU-rô MÊ-di-kô | tenho plano de saúde |  |
+| `7af55b962c` | seguro médico | sê-GU-rô MÊ-di-kô | part of: tenho plano de saúde |  |
+| `4fbbf83207` | pase, por favor. ¿qué le pasa? | PA-ssê, pôr fa-BÔR. ¿kê lê PA-ssa? | conversation: Entre, por favor. O que você tem? |  |
+| `6923fe7d07` | me siento muy mal, doctor. tengo tos y fiebre. | mê SIÊN-tô mui mal, dôk-TÔR. TÊN-gô tôs i FIÊ-brê. | conversation: Estou me sentindo muito mal, doutor. Estou com tosse e febre. |  |
+| `ff5389897a` | ¿desde cuándo? | ¿DÊS-dê KUAN-dô? | conversation: Desde quando? |  |
+| `deadc5c319` | desde el lunes. y ayer estaba mareada. | DÊS-dê êl LU-nês. i a-IÊR ês-TA-ba ma-rê-A-da. | conversation: Desde segunda. E ontem eu estava tonta. |  |
+| `1515b11ea2` | ¿le duele la garganta? abra la boca, por favor. | ¿lê DUÊ-lê la gar-GAN-ta? A-bra la BÔ-ka, pôr fa-BÔR. | conversation: Está com dor de garganta? Abra a boca, por favor. |  |
+| `50f8db66c3` | sí, y me cuesta dormir. ¿es grave? | si, i mê KUÊS-ta dôr-MIR. ¿ês GRA-bê? | conversation: Estou, e tenho dificuldade para dormir. É grave? |  |
+| `caade57fae` | no, es una infección. ¿es alérgico a alguna medicina? | nô, ês U-na in-fêk-SIÔN. ¿ês a-LÊR-hi-kô a al-GU-na mê-di-SSI-na? | conversation: Não, é uma infecção. Você é alérgico a algum remédio? |  |
+| `57759ae0bb` | no, a ninguna. | nô, a nin-GU-na. | conversation: Não, a nenhum. |  |
+| `ae90c0d74d` | bien. tome una pastilla cada ocho horas, por siete días. | biên. TÔ-mê U-na pas-TI-ia KA-da Ô-tchô Ô-ras, pôr SIÊ-tê DI-as. | conversation: Bom. Tome um comprimido a cada oito horas, por sete dias. |  |
+| `fe42dd2ef2` | ¿puedo ir a trabajar? | ¿PUÊ-dô ir a tra-ba-HAR? | conversation: Posso ir trabalhar? |  |
+| `75552c42ed` | es mejor que descanse unos días. y tome mucha agua. | ês mê-HÔR kê dês-KAN-sê U-nôs DI-as. i TÔ-mê MU-tcha A-gua. | conversation: É melhor você descansar uns dois dias. E beba muita água. |  |
+| `a2cf9306ad` | muchas gracias. ¿cuándo tengo que regresar? | MU-tchas GRA-ssias. ¿KUAN-dô TÊN-gô kê rrê-grê-SSAR? | conversation: Muito obrigada. Quando tenho que voltar? |  |
+| `c49ab25b91` | si no se siente mejor en tres días, llámeme. | si nô sê SIÊN-tê mê-HÔR ên três DI-as, IA-mê-mê. | conversation: Se não se sentir melhor em três dias, me ligue. |  |
+
+## Unidade 49 · O que ele disse?
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `65e2dac6d7` | me dijo que sí | mê DI-hô kê si | ele me disse que sim |  |
+| `04d245aaf4` | dijo que venía | DI-hô kê bê-NI-a | ele disse que vinha |  |
+| `e751305910` | que venía | kê bê-NI-a | part of: ele disse que vinha |  |
+| `55242f42f1` | me preguntó si quería ir | mê prê-gun-TÔ si kê-RI-a ir | ela me perguntou se eu queria ir |  |
+| `57f4c71a88` | si quería ir | si kê-RI-a ir | part of: ela me perguntou se eu queria ir |  |
+| `fc8bd1e2da` | le dije la verdad | lê DI-hê la bêr-DAD | eu disse a verdade para ele |  |
+| `b9aa3a59ed` | la verdad | la bêr-DAD | part of: eu disse a verdade para ele |  |
+| `232892ec82` | me contaron que te casaste | mê kôn-TA-rôn kê tê ka-SSAS-tê | me contaram que você se casou |  |
+| `a910062c8b` | que te casaste | kê tê ka-SSAS-tê | part of: me contaram que você se casou |  |
+| `f80e63f999` | ¿qué te dijo? | ¿kê tê DI-hô? | o que ele te disse? |  |
+| `aa9318e096` | me pidió que lo esperara | mê pi-DIÔ kê lô ês-pê-RA-ra | ele me pediu para esperar |  |
+| `f6ee013468` | que lo esperara | kê lô ês-pê-RA-ra | part of: ele me pediu para esperar |  |
+| `8c6a9f71db` | según ella | sê-GUN Ê-ia | segundo ela |  |
+| `d6bef33b52` | no le digas a nadie | nô lê DI-gas a NA-diê | não conte para ninguém |  |
+| `ef6bdc0ce3` | a nadie | a NA-diê | part of: não conte para ninguém |  |
+| `1a6f18040c` | te lo prometo | tê lô prô-MÊ-tô | eu prometo |  |
+| `2b2c31141d` | lo prometo | lô prô-MÊ-tô | part of: eu prometo |  |
+| `833407f251` | es un secreto | ês un sê-KRÊ-tô | é segredo |  |
+| `41b7793384` | un secreto | un sê-KRÊ-tô | part of: é segredo |  |
+| `364c02cbf5` | me avisas | mê a-BI-ssas | me avisa |  |
+| `3de543c7ab` | me dices |  | example in the note for: me avisa |  |
+| `e4a1fa4616` | ¿ya sabes? Carlos me contó que se va a casar. | ¿ia SA-bês? KAR-lôs mê kôn-TÔ kê sê ba a ka-SSAR. | conversation: Já soube? O Carlos me contou que vai se casar. |  |
+| `a0c602dbe8` | ¡no manches! ¿cuándo te dijo? | ¡nô MAN-tchês! ¿KUAN-dô tê DI-hô? | conversation: Não brinca! Quando ele te disse? |  |
+| `d69e1bdd90` | ayer. me pidió que no le dijera a nadie. | a-IÊR. mê pi-DIÔ kê nô lê di-HÊ-ra a NA-diê. | conversation: Ontem. Ele me pediu para não contar para ninguém. |  |
+| `bc8b223422` | ¡pero me lo estás diciendo a mí! | ¡PÊ-rô mê lô ês-TAS di-SSIÊN-dô a mi! | conversation: Mas você está me contando! |  |
+| `f42d538190` | bueno, a ti sí. pero es un secreto. no le digas a Lucía. | BUÊ-nô, a ti si. PÊ-rô ês un sê-KRÊ-tô. nô lê DI-gas a lu-SSI-a. | conversation: Bom, para você sim. Mas é segredo. Não conte para a Lucía. |  |
+| `fa5759694c` | te lo prometo. ¿y qué dijo su mamá? | tê lô prô-MÊ-tô. ¿i kê DI-hô su ma-MA? | conversation: Prometo. E o que a mãe dele disse? |  |
+| `0c19d55485` | dijo que estaba muy contenta, pero que quería conocer a la novia. | DI-hô kê ês-TA-ba mui kôn-TÊN-ta, PÊ-rô kê kê-RI-a kô-nô-SSÊR a la NÔ-bia. | conversation: Disse que está muito feliz, mas que quer conhecer a noiva. |  |
+| `fdccc5a266` | ¿no la conoce? | ¿nô la kô-NÔ-ssê? | conversation: Ela não conhece? |  |
+| `1b54478517` | no. según Carlos, su mamá siempre está ocupada. | nô. sê-GUN KAR-lôs, su ma-MA SIÊM-prê ês-TA ô-ku-PA-da. | conversation: Não. Segundo o Carlos, a mãe dele está sempre ocupada. |  |
+| `f79fe01247` | ¿y cuándo es la boda? | ¿i KUAN-dô ês la BÔ-da? | conversation: E quando é o casamento? |  |
+| `2d75af8cb0` | me dijo que en mayo. nos va a invitar a los dos. | mê DI-hô kê ên MA-iô. nôs ba a in-bi-TAR a lôs dôs. | conversation: Ele me disse que em maio. Vai convidar nós dois. |  |
+| `52ce7c5660` | ¡qué emoción! si sabes algo más, me avisas. | ¡kê ê-mô-SSIÔN! si SA-bês AL-gô mas, mê a-BI-ssas. | conversation: Que emoção! Se souber de mais alguma coisa, me avisa. |  |
+
+## Unidade 50 · Falar da sua fé
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `b69a0753be` | Jesús cambió mi vida | hê-SSUS kam-BIÔ mi BI-da | Jesus mudou a minha vida |  |
+| `6d5b1a69f5` | cambió mi vida | kam-BIÔ mi BI-da | part of: Jesus mudou a minha vida |  |
+| `8e5751ddaf` | antes me sentía sola | AN-tês mê sên-TI-a SÔ-la | antes eu me sentia sozinha |  |
+| `ef4e610dd7` | me sentía sola | mê sên-TI-a SÔ-la | part of: antes eu me sentia sozinha |  |
+| `e4246b228c` | confío en Dios | kôn-FI-ô ên diôs | confio em Deus |  |
+| `fe6621b1dd` | en Dios | ên diôs | part of: confio em Deus |  |
+| `3b0e217243` | ¿cómo puedo orar por ti? | ¿KÔ-mô PUÊ-dô ô-RAR pôr ti? | como posso orar por você? |  |
+| `4675cbc092` | puedo orar por ti? | PUÊ-dô ô-RAR pôr ti? | part of: como posso orar por você? |  |
+| `298d4cfd78` | estoy orando por tu familia | ês-TÔI ô-RAN-dô pôr tu fa-MI-lia | estou orando pela sua família |  |
+| `0e6c8a0b14` | por tu familia | pôr tu fa-MI-lia | part of: estou orando pela sua família |  |
+| `788400fd4e` | que Dios te dé paz | kê diôs tê dê pas | que Deus te dê paz |  |
+| `5e495e09f3` | te dé paz | tê dê pas | part of: que Deus te dê paz |  |
+| `d76da8f43d` | Dios nunca me ha dejado | diôs NUN-ka mê a dê-HA-dô | Deus nunca me abandonou |  |
+| `d0d2324ab6` | me ha dejado | mê a dê-HA-dô | part of: Deus nunca me abandonou |  |
+| `4e5da3ca04` | ¿quieres venir a la iglesia conmigo? | ¿KIÊ-rês bê-NIR a la i-GLÊ-ssia kôn-MI-gô? | quer ir à igreja comigo? |  |
+| `2829ff1f31` | a la iglesia conmigo? | a la i-GLÊ-ssia kôn-MI-gô? | part of: quer ir à igreja comigo? |  |
+| `cc3ffee289` | este versículo me ayuda mucho | ÊS-tê bêr-SI-ku-lô mê a-IU-da MU-tchô | este versículo me ajuda muito |  |
+| `59a40953a4` | me ayuda mucho | mê a-IU-da MU-tchô | part of: este versículo me ajuda muito |  |
+| `1dc5a819e6` | Señor, te damos gracias | sê-NHÔR, tê DA-môs GRA-ssias | Senhor, nós te damos graças |  |
+| `1b520e5a0f` | te damos gracias | tê DA-môs GRA-ssias | part of: Senhor, nós te damos graças |  |
+| `528c8850ec` | perdónanos | pêr-DÔ-na-nôs | perdoa-nos |  |
+| `795549bbd5` | en el nombre de Jesús | ên êl NÔM-brê dê hê-SSUS | em nome de Jesus |  |
+| `54e4a3f9da` | de Jesús | dê hê-SSUS | part of: em nome de Jesus |  |
+| `bd6c384d79` | hola, creo que no nos conocemos. ¿es tu primera vez aquí? | Ô-la, KRÊ-ô kê nô nôs kô-nô-SSÊ-môs. ¿ês tu pri-MÊ-ra bês a-KI? | conversation: Oi, acho que a gente não se conhece. É sua primeira vez aqui? |  |
+| `20268cb0ad` | sí, me invitó una amiga. me gustó mucho la música. | si, mê in-bi-TÔ U-na a-MI-ga. mê gus-TÔ MU-tchô la MU-ssi-ka. | conversation: É, uma amiga me convidou. Gostei muito da música. |  |
+| `76062127c6` | qué bueno que viniste. yo llegué hace cinco años. | kê BUÊ-nô kê bi-NIS-tê. iô iê-GUÊ A-ssê SIN-kô A-nhôs. | conversation: Que bom que você veio. Eu cheguei há cinco anos. |  |
+| `60ea650471` | ¿y por qué viniste? | ¿i pôr KÊ bi-NIS-tê? | conversation: E por que você veio? |  |
+| `cc0f00abfc` | antes me sentía muy sola. un amigo oró por mí, y Jesús cambió mi vida. | AN-tês mê sên-TI-a mui SÔ-la. un a-MI-gô ô-RÔ pôr mi, i hê-SSUS kam-BIÔ mi BI-da. | conversation: Antes eu me sentia muito sozinha. Um amigo orou por mim, e Jesus mudou a minha vida. |  |
+| `fcba8de539` | qué bonito. yo también creo en Dios, pero a veces es difícil. | kê bô-NI-tô. iô tam-BIÊN KRÊ-ô ên diôs, PÊ-rô a BÊ-ssês ês di-FI-ssil. | conversation: Que bonito. Eu também acredito em Deus, mas às vezes é difícil. |  |
+| `363c5d3b23` | sí. pero Dios nunca me ha dejado. ¿puedo orar por ti? | si. PÊ-rô diôs NUN-ka mê a dê-HA-dô. ¿PUÊ-dô ô-RAR pôr ti? | conversation: É. Mas Deus nunca me abandonou. Posso orar por você? |  |
+| `132405f539` | claro. mi papá está enfermo. | KLA-rô. mi pa-PA ês-TA ên-FÊR-mô. | conversation: Claro. Meu pai está doente. |  |
+| `ca23561cc8` | Señor, te pedimos por su papá. dale salud, y dale paz a su familia. en el nombre de Jesús, amén. | sê-NHÔR, tê pê-DI-môs pôr su pa-PA. DA-lê sa-LUD, i DA-lê pas a su fa-MI-lia. ên êl NÔM-brê dê hê-SSUS, a-MÊN. | conversation: Senhor, nós te pedimos por este pai. Dá saúde a ele, e dá paz à família dele. Em nome de Jesus, amém. |  |
+| `09a512ce7f` | amén. muchas gracias, de verdad. | a-MÊN. MU-tchas GRA-ssias, dê bêr-DAD. | conversation: Amém. Muito obrigada, de verdade. |  |
+| `417861d481` | de nada. ¿quieres venir a comer con nosotros? | dê NA-da. ¿KIÊ-rês bê-NIR a kô-MÊR kôn nô-SSÔ-trôs? | conversation: De nada. Quer vir comer com a gente? |  |
+| `c5df8f4341` | me encantaría. | mê ên-kan-ta-RI-a. | conversation: Com muito gosto. |  |
+
 ## The sounds
 
 | File name | Spanish | Pronunciation | Meaning | Recorded |
@@ -964,3 +1440,21 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `58eec6f4b1` | un señor dijo: "¿es su cartera?" | un sê-NHÔR DI-hô: "¿ês su kar-TÊ-ra?" | A carteira perdida: Um homem disse: “Esta é a sua carteira?” |  |
 | `da6a9fe21a` | "¡sí! ¡gracias!", dijo Lupita. | "¡si! ¡GRA-ssias!", DI-hô lu-PI-ta. | A carteira perdida: “Sim! Obrigada!”, disse Lupita. |  |
 | `a534af8794` | al final estaba contenta. "¡gracias a Dios!" | al fi-NAL ês-TA-ba kôn-TÊN-ta. "¡GRA-ssias a diôs!" | A carteira perdida: No final ela estava feliz. “Graças a Deus!” |  |
+| `fba1c10e6c` | cuando era niña, vivía en un pueblo muy chico. | KUAN-dô Ê-ra NI-nha, bi-BI-a ên un PUÊ-blô mui TCHI-kô. | Quando eu era menina: Quando eu era menina, morava numa cidade muito pequena. |  |
+| `83d8aff530` | no había luz, y en la noche mi papá nos contaba historias. | nô a-BI-a lus, i ên la NÔ-tchê mi pa-PA nôs kôn-TA-ba is-TÔ-rias. | Quando eu era menina: Não tinha luz, e à noite meu pai contava histórias para nós. |  |
+| `021efd4bda` | mis hermanos y yo caminábamos una hora para llegar a la escuela. | mis êr-MA-nôs i iô ka-mi-NA-ba-môs U-na Ô-ra PA-ra iê-GAR a la ês-KUÊ-la. | Quando eu era menina: Meus irmãos e eu caminhávamos uma hora para chegar à escola. |  |
+| `42e0c14c2b` | un día empezó a llover y el río creció mucho. | un DI-a êm-pê-SSÔ a iô-BÊR i êl RRI-ô krê-SSIÔ MU-tchô. | Quando eu era menina: Um dia começou a chover e o rio subiu muito. |  |
+| `07c1c57651` | no podíamos regresar, y un señor nos llevó en su caballo. | nô pô-DI-a-môs rrê-grê-SSAR, i un sê-NHÔR nôs iê-BÔ ên su ka-BA-iô. | Quando eu era menina: Não podíamos voltar, e um homem nos levou no seu cavalo. |  |
+| `8bb8800edc` | hoy hay un puente, pero todavía me acuerdo de ese caballo. | ôi ai un PUÊN-tê, PÊ-rô tô-da-BI-a mê a-KUÊR-dô dê Ê-ssê ka-BA-iô. | Quando eu era menina: Hoje tem uma ponte, mas ainda me lembro daquele cavalo. |  |
+| `a369cce556` | buenos días. hace dos semanas compré una lámpara en su tienda. | BUÊ-nôs DI-as. A-ssê dôs sê-MA-nas kôm-PRÊ U-na LAM-pa-ra ên su TIÊN-da. | Um e-mail para uma loja: Bom dia. Há duas semanas comprei uma luminária na sua loja. |  |
+| `bc2f99c128` | me dijeron que llegaba en tres días, pero llegó ayer. | mê di-HÊ-rôn kê iê-GA-ba ên três DI-as, PÊ-rô iê-GÔ a-IÊR. | Um e-mail para uma loja: Me disseram que chegava em três dias, mas chegou ontem. |  |
+| `1c5f576ef1` | además, llegó rota y no es del color que pedí. | a-dê-MAS, iê-GÔ RRÔ-ta i nô ês dêl kô-LÔR kê pê-DI. | Um e-mail para uma loja: Além disso, chegou quebrada e não é da cor que eu pedi. |  |
+| `98a88e4ecc` | llamé dos veces, pero nadie me ayudó. | ia-MÊ dôs BÊ-ssês, PÊ-rô NA-diê mê a-iu-DÔ. | Um e-mail para uma loja: Liguei duas vezes, mas ninguém me ajudou. |  |
+| `3166b6c8b8` | quisiera que me la cambiaran o que me devolvieran mi dinero. | ki-SSIÊ-ra kê mê la kam-BIA-ran ô kê mê dê-bôl-BIÊ-ran mi di-NÊ-rô. | Um e-mail para uma loja: Gostaria que vocês trocassem ou devolvessem meu dinheiro. |  |
+| `bd747e57c1` | gracias por su ayuda. Ana Torres | GRA-ssias pôr su a-IU-da. A-na TÔ-rrês | Um e-mail para uma loja: Obrigada pela ajuda. Ana Torres |  |
+| `6cb16df1d1` | querida Sara: espero que tú y tu familia estén bien. | kê-RI-da SA-ra: ês-PÊ-rô kê tu i tu fa-MI-lia ês-TÊN biên. | Notícias de uma amiga: Querida Sara: espero que você e sua família estejam bem. |  |
+| `67a28e1837` | te cuento que mi mamá ya salió del hospital, gracias a Dios. | tê KUÊN-tô kê mi ma-MA ia sa-LIÔ dêl ôs-pi-TAL, GRA-ssias a diôs. | Notícias de uma amiga: Queria te contar que minha mãe já saiu do hospital, graças a Deus. |  |
+| `de99768ae6` | cuando estaba enferma, yo tenía mucho miedo y no podía dormir. | KUAN-dô ês-TA-ba ên-FÊR-ma, iô tê-NI-a MU-tchô MIÊ-dô i nô pô-DI-a dôr-MIR. | Notícias de uma amiga: Quando ela estava doente, eu tinha muito medo e não conseguia dormir. |  |
+| `98fbc66c67` | una noche leí un versículo: no tengas miedo, porque yo estoy contigo. | U-na NÔ-tchê lê-I un bêr-SI-ku-lô: nô TÊN-gas MIÊ-dô, PÔR-kê iô ês-TÔI kôn-TI-gô. | Notícias de uma amiga: Uma noite li um versículo: não tenha medo, porque eu estou com você. |  |
+| `5507671879` | desde ese día sentí paz. sé que estabas orando por nosotros. | DÊS-dê Ê-ssê DI-a sên-TI pas. sê kê ês-TA-bas ô-RAN-dô pôr nô-SSÔ-trôs. | Notícias de uma amiga: Desde aquele dia senti paz. Sei que você orou por nós. |  |
+| `ec6a7c1ab3` | ojalá pudieras venir en Navidad. ¡te extrañamos! | ô-ha-LA pu-DIÊ-ras bê-NIR ên na-bi-DAD. ¡tê êks-tra-NHA-môs! | Notícias de uma amiga: Quem dera você pudesse vir no Natal. Estamos com saudade de você! |  |

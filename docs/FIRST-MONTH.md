@@ -26,3 +26,9 @@ De 15 a 30 minutos por dia.
 
 - **Sons › Ler:** as frases que você já sabe de ouvido, escritas em espanhol, para ler em voz alta.
 - Unidades 23 a 28, e depois o nível A2: o passado, os planos, querer e ter que, o seu dia, contar uma história.
+
+## Depois: B1
+
+Unidades 39 a 50: contar histórias com *fui* e *iba*, desejos (*quiero que vengas*), o se (*si tuviera tiempo, iría*) e
+situações reais, como alugar um apartamento ou uma entrevista de emprego. As conversas são mais longas. Se os verbos
+parecerem demais, volte antes por uma semana às unidades 29 a 38.
